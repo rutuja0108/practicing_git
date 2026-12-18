@@ -1,2 +1,2 @@
-## Practicing Git Command
+### Practicing Git Command
 ### Its working
